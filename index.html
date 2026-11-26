@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yumi Sushi | Culinária Japonesa Contemporânea & Delivery</title>
+  <meta name="description" content="Experimente o melhor da gastronomia japonesa artesanal no conforto da sua casa. Peixes frescos, cortes nobres e entrega rápida com o Yumi Sushi.">
+  
+  <!-- Google Fonts: Cinzel & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="topbar">
+    <div class="container topbar-content">
+      <div class="topbar-status">
+        <span class="status-indicator"></span>
+        <span>Aberto hoje para pedidos • 18:30 às 23:30</span>
+      </div>
+      <div class="topbar-info">
+        <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"/><circle cx="12" cy="10" r="3"/></svg> Entregas em toda a região</span>
+        <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> (48) 98765-4321</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="header" id="header">
+    <div class="container header-container">
+      <!-- Brand Logo -->
+      <a href="#home" class="logo">
+        <div class="logo-symbol">
+          <span class="kanji-symbol">弓</span>
+        </div>
+        <div class="logo-text">
+          <span class="brand-name">YUMI <span>SUSHI</span></span>
+          <span class="brand-sub">由美寿司 • DELIVERY ARTESANAL</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="nav" id="main-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#home" class="nav-link active">Início</a></li>
+          <li class="nav-item"><a href="#categorias" class="nav-link">Categorias</a></li>
+          <li class="nav-item"><a href="#populares" class="nav-link">Mais Populares</a></li>
+          <li class="nav-item"><a href="#diferenciais" class="nav-link">Diferenciais</a></li>
+          <li class="nav-item"><a href="#contato" class="nav-link">Contato</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <button class="cart-trigger" id="cart-button" aria-label="Abrir carrinho de compras">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span class="cart-label">Carrinho</span>
+          <span class="cart-badge" id="cart-counter">0</span>
+        </button>
+
+        <a href="#populares" class="btn btn-primary header-cta">Pedir Agora</a>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu de navegação" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu Overlay -->
+  <div class="mobile-drawer" id="mobile-drawer">
+    <div class="drawer-header">
+      <div class="logo">
+        <div class="logo-symbol small">
+          <span class="kanji-symbol">弓</span>
+        </div>
+        <div class="logo-text">
+          <span class="brand-name">YUMI <span>SUSHI</span></span>
+        </div>
+      </div>
+      <button class="close-drawer" id="close-drawer" aria-label="Fechar menu">✕</button>
+    </div>
+    <nav class="drawer-nav">
+      <ul>
+        <li><a href="#home" class="drawer-link">Início</a></li>
+        <li><a href="#categorias" class="drawer-link">Categorias</a></li>
+        <li><a href="#populares" class="drawer-link">Mais Populares</a></li>
+        <li><a href="#diferenciais" class="drawer-link">Diferenciais</a></li>
+        <li><a href="#contato" class="drawer-link">Contato & Horários</a></li>
+      </ul>
+      <div class="drawer-footer">
+        <a href="#populares" class="btn btn-primary btn-block drawer-link">Ver Cardápio Completo</a>
+      </div>
+    </nav>
+  </div>
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="hero-bg-accent"></div>
+      <div class="container hero-container">
+        
+        <div class="hero-content">
+          <div class="hero-tag">
+            <span class="hanko-seal">印</span>
+            <span>Alta Gastronomia Japonesa</span>
+          </div>
+
+          <h1 class="hero-title">
+            A arte milenar do sushi contemporâneo, direto na sua mesa.
+          </h1>
+
+          <p class="hero-description">
+            Cortes precisos de peixes frescos nobres selecionados diariamente. Experimente o equilíbrio perfeito entre tradição oriental, frescor absoluto e sofisticação no seu delivery.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#populares" class="btn btn-primary btn-lg">
+              <span>Ver Cardápio</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#categorias" class="btn btn-outline btn-lg">
+              <span>Explorar Categorias</span>
+            </a>
+          </div>
+
+          <!-- Quick Metrics -->
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-value">30-45 <small>min</small></span>
+              <span class="stat-label">Entrega Rápida</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-value">4.9 ★</span>
+              <span class="stat-label">+850 Avaliações</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-value">100%</span>
+              <span class="stat-label">Peixes Frescos</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-media-wrapper">
+            <div class="hero-circle-backdrop"></div>
+            <img 
+              src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=1100&q=85" 
+              alt="Combinado de sushis e sashimis frescos em prato de cerâmica preta japonesa" 
+              class="hero-img"
+              loading="eager"
+            >
+            <!-- Floating Badge 1 -->
+            <div class="floating-card top-right">
+              <div class="floating-icon">🍣</div>
+              <div class="floating-info">
+                <span class="floating-title">Chef's Omakase</span>
+                <span class="floating-sub">Seleção artesanal diária</span>
+              </div>
+            </div>
+            <!-- Floating Badge 2 -->
+            <div class="floating-card bottom-left">
+              <div class="floating-badge-dot"></div>
+              <div class="floating-info">
+                <span class="floating-title">Peixe Nobre do Dia</span>
+                <span class="floating-sub">Salmão Fresco & Atum Selado</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CATEGORIES SECTION -->
+    <section class="section categories-section" id="categorias">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-subtitle">
+            <span class="kanji-accent">メニュー</span>
+            <span>CARDÁPIO DIGITAL</span>
+          </div>
+          <h2 class="section-title">Explore Nossas Especialidades</h2>
+          <p class="section-description">
+            Do clássico sashimis aos uramakis contemporâneos trufados, descubra cada criação pensada nos mínimos detalhes.
+          </p>
+        </div>
+
+        <div class="categories-grid">
+          <!-- Category 1 -->
+          <a href="#populares" class="category-card" data-category="combinados">
+            <div class="category-img-box">
+              <img src="https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=600&q=80" alt="Combinados & Barcas de Sushi" loading="lazy">
+              <span class="category-badge">12 opções</span>
+            </div>
+            <div class="category-content">
+              <h3 class="category-name">Combinados & Barcas</h3>
+              <p class="category-desc">Harmonizações exclusivas com os melhores cortes para compartilhar.</p>
+              <span class="category-cta">Explorar pratos →</span>
+            </div>
+          </a>
+
+          <!-- Category 2 -->
+          <a href="#populares" class="category-card" data-category="sushis">
+            <div class="category-img-box">
+              <img src="https://images.unsplash.com/photo-1611143669185-af224c5e3252?auto=format&fit=crop&w=600&q=80" alt="Sushis & Niguiris Artesanais" loading="lazy">
+              <span class="category-badge">18 opções</span>
+            </div>
+            <div class="category-content">
+              <h3 class="category-name">Sushis Especiais</h3>
+              <p class="category-desc">Niguiris maçaricados, gunkan com ovas e uramakis trufados.</p>
+              <span class="category-cta">Explorar pratos →</span>
+            </div>
+          </a>
+
+          <!-- Category 3 -->
+          <a href="#populares" class="category-card" data-category="sashimis">
+            <div class="category-img-box">
+              <img src="https://images.unsplash.com/photo-1534482421-64566f976cfa?auto=format&fit=crop&w=600&q=80" alt="Sashimis Nobres de Peixe Fresco" loading="lazy">
+              <span class="category-badge">10 opções</span>
+            </div>
+            <div class="category-content">
+              <h3 class="category-name">Sashimis Nobres</h3>
+              <p class="category-desc">Lâminas precisas de salmão, atum ruby e peixes brancos da estação.</p>
+              <span class="category-cta">Explorar pratos →</span>
+            </div>
+          </a>
+
+          <!-- Category 4 -->
+          <a href="#populares" class="category-card" data-category="temakis">
+            <div class="category-img-box">
+              <img src="https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56?auto=format&fit=crop&w=600&q=80" alt="Temakis Crocantes" loading="lazy">
+              <span class="category-badge">8 opções</span>
+            </div>
+            <div class="category-content">
+              <h3 class="category-name">Temakis Artesanais</h3>
+              <p class="category-desc">Alga super crocante, recheio generoso e combinações surpreendentes.</p>
+              <span class="category-cta">Explorar pratos →</span>
+            </div>
+          </a>
+
+          <!-- Category 5 -->
+          <a href="#populares" class="category-card" data-category="quentes">
+            <div class="category-img-box">
+              <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=600&q=80" alt="Pratos Quentes Orientais" loading="lazy">
+              <span class="category-badge">14 opções</span>
+            </div>
+            <div class="category-content">
+              <h3 class="category-name">Pratos Quentes & Entradas</h3>
+              <p class="category-desc">Guiozas selados, yakisoba tradicional, shimeji na manteiga e harumakis.</p>
+              <span class="category-cta">Explorar pratos →</span>
+            </div>
+          </a>
+
+          <!-- Category 6 -->
+          <a href="#populares" class="category-card" data-category="bebidas">
+            <div class="category-img-box">
+              <img src="https://images.unsplash.com/photo-1556881286-fc6915169721?auto=format&fit=crop&w=600&q=80" alt="Bebidas & Sobremesas Orientais" loading="lazy">
+              <span class="category-badge">9 opções</span>
+            </div>
+            <div class="category-content">
+              <h3 class="category-name">Bebidas & Sobremesas</h3>
+              <p class="category-desc">Saquês selecionados, cervejas japonesas, chás gelados e sobremesas finas.</p>
+              <span class="category-cta">Explorar pratos →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- POPULAR PRODUCTS SECTION -->
+    <section class="section popular-section" id="populares">
+      <div class="container">
+        <div class="popular-header-wrapper">
+          <div class="section-header align-left">
+            <div class="section-subtitle">
+              <span class="kanji-accent">人気料理</span>
+              <span>OS MAIS PEDIDOS</span>
+            </div>
+            <h2 class="section-title">Destaques do Cardápio</h2>
+            <p class="section-description">
+              As criações que conquistaram o paladar dos nossos clientes mais exigentes.
+            </p>
+          </div>
+
+          <!-- Category Filter Tabs -->
+          <div class="filter-tabs" role="tablist" aria-label="Filtro de pratos">
+            <button class="filter-btn active" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="combinados">Combinados</button>
+            <button class="filter-btn" data-filter="sushis">Sushis</button>
+            <button class="filter-btn" data-filter="sashimis">Sashimis</button>
+            <button class="filter-btn" data-filter="temakis">Temakis</button>
+          </div>
+        </div>
+
+        <div class="products-grid" id="products-grid">
+          <!-- Product Card 1 -->
+          <article class="product-card" data-item-category="combinados">
+            <div class="product-badge-wrap">
+              <span class="product-tag highlight">Mais Vendido</span>
+            </div>
+            <div class="product-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=800&q=80" 
+                alt="Combinado Yumi Omakase Premium" 
+                loading="lazy"
+                class="product-image"
+              >
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="product-category-name">Combinado Premium</span>
+                <span class="product-rating">★ 4.9 (142)</span>
+              </div>
+              <h3 class="product-title">Combinado Yumi Omakase (32 Peças)</h3>
+              <p class="product-desc">
+                8 sashimis de salmão maçaricado, 4 sashimis de atum ruby, 8 niguiris trufados com flor de sal, 8 uramakis ebi e 4 gunkans de salmão com ovas massago.
+              </p>
+              <div class="product-footer">
+                <div class="product-price-box">
+                  <span class="price-currency">R$</span>
+                  <span class="price-amount">139,90</span>
+                </div>
+                <button class="btn-add-cart" data-id="1" data-name="Combinado Yumi Omakase (32 Peças)" data-price="139.90" data-image="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=800&q=80" aria-label="Adicionar Combinado Yumi Omakase ao carrinho">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                  </svg>
+                  <span>Adicionar</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product Card 2 -->
+          <article class="product-card" data-item-category="sashimis">
+            <div class="product-badge-wrap">
+              <span class="product-tag">Corte Nobre</span>
+            </div>
+            <div class="product-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1534482421-64566f976cfa?auto=format&fit=crop&w=800&q=80" 
+                alt="Sashimi Degustação Salmão & Atum" 
+                loading="lazy"
+                class="product-image"
+              >
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="product-category-name">Sashimis</span>
+                <span class="product-rating">★ 5.0 (98)</span>
+              </div>
+              <h3 class="product-title">Sashimi Degustação Imperial (15 Peças)</h3>
+              <p class="product-desc">
+                5 lâminas de salmão fresco, 5 lâminas de atum red ruby e 5 lâminas de peixe branco marinado com raspas de limão siciliano e azeite extravirgem.
+              </p>
+              <div class="product-footer">
+                <div class="product-price-box">
+                  <span class="price-currency">R$</span>
+                  <span class="price-amount">74,90</span>
+                </div>
+                <button class="btn-add-cart" data-id="2" data-name="Sashimi Degustação Imperial (15 Peças)" data-price="74.90" data-image="https://images.unsplash.com/photo-1534482421-64566f976cfa?auto=format&fit=crop&w=800&q=80" aria-label="Adicionar Sashimi Degustação ao carrinho">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                  </svg>
+                  <span>Adicionar</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product Card 3 -->
+          <article class="product-card" data-item-category="sushis">
+            <div class="product-badge-wrap">
+              <span class="product-tag special">Especial do Chef</span>
+            </div>
+            <div class="product-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1611143669185-af224c5e3252?auto=format&fit=crop&w=800&q=80" 
+                alt="Niguiri de Salmão Trufado" 
+                loading="lazy"
+                class="product-image"
+              >
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="product-category-name">Sushis Especiais</span>
+                <span class="product-rating">★ 4.9 (88)</span>
+              </div>
+              <h3 class="product-title">Niguiri Salmão Trufado (4 Unidades)</h3>
+              <p class="product-desc">
+                Cortes de salmão levemente maçaricados na brasa, azeite de trufas brancas selecionadas, flor de sal do Himalaia e ciboulette fresca picadinha.
+              </p>
+              <div class="product-footer">
+                <div class="product-price-box">
+                  <span class="price-currency">R$</span>
+                  <span class="price-amount">36,90</span>
+                </div>
+                <button class="btn-add-cart" data-id="3" data-name="Niguiri Salmão Trufado (4 Unidades)" data-price="36.90" data-image="https://images.unsplash.com/photo-1611143669185-af224c5e3252?auto=format&fit=crop&w=800&q=80" aria-label="Adicionar Niguiri Trufado ao carrinho">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                  </svg>
+                  <span>Adicionar</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product Card 4 -->
+          <article class="product-card" data-item-category="temakis">
+            <div class="product-badge-wrap">
+              <span class="product-tag">Crocante & Fresco</span>
+            </div>
+            <div class="product-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56?auto=format&fit=crop&w=800&q=80" 
+                alt="Temaki Ebi Furai com Salmão Spicy" 
+                loading="lazy"
+                class="product-image"
+              >
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="product-category-name">Temakis Artesanais</span>
+                <span class="product-rating">★ 4.8 (76)</span>
+              </div>
+              <h3 class="product-title">Temaki Ebi Furai & Salmão Spicy</h3>
+              <p class="product-desc">
+                Alga nori crocante envolta em plástico protetor térmico, camarão grande empanado na farinha panko, salmão fresco picado e molho spicy da casa.
+              </p>
+              <div class="product-footer">
+                <div class="product-price-box">
+                  <span class="price-currency">R$</span>
+                  <span class="price-amount">38,50</span>
+                </div>
+                <button class="btn-add-cart" data-id="4" data-name="Temaki Ebi Furai & Salmão Spicy" data-price="38.50" data-image="https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56?auto=format&fit=crop&w=800&q=80" aria-label="Adicionar Temaki ao carrinho">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                  </svg>
+                  <span>Adicionar</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product Card 5 -->
+          <article class="product-card" data-item-category="sushis">
+            <div class="product-badge-wrap">
+              <span class="product-tag highlight">Queridinho</span>
+            </div>
+            <div class="product-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=800&q=80" 
+                alt="Uramaki Especial com Alho-Poró Crocante" 
+                loading="lazy"
+                class="product-image"
+              >
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="product-category-name">Uramakis</span>
+                <span class="product-rating">★ 4.9 (115)</span>
+              </div>
+              <h3 class="product-title">Uramaki Salmão Crispy (8 Peças)</h3>
+              <p class="product-desc">
+                Enrolado invertido recheado com salmão fresco em cubos e cream cheese cremoso, envolto em gergelim tostado e finalizado com alho-poró crocante.
+              </p>
+              <div class="product-footer">
+                <div class="product-price-box">
+                  <span class="price-currency">R$</span>
+                  <span class="price-amount">44,00</span>
+                </div>
+                <button class="btn-add-cart" data-id="5" data-name="Uramaki Salmão Crispy (8 Peças)" data-price="44.00" data-image="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=800&q=80" aria-label="Adicionar Uramaki ao carrinho">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                  </svg>
+                  <span>Adicionar</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product Card 6 -->
+          <article class="product-card" data-item-category="sushis">
+            <div class="product-badge-wrap">
+              <span class="product-tag">Clássico Quente</span>
+            </div>
+            <div class="product-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1617196034183-421b4917c92d?auto=format&fit=crop&w=800&q=80" 
+                alt="Hot Roll Yumi Sweet Chilli Especial" 
+                loading="lazy"
+                class="product-image"
+              >
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="product-category-name">Hot Rolls</span>
+                <span class="product-rating">★ 4.8 (104)</span>
+              </div>
+              <h3 class="product-title">Hot Roll Yumi Sweet Chilli (8 Peças)</h3>
+              <p class="product-desc">
+                Empanado crocante frito na hora, recheado com salmão fresco e cream cheese, coberto com molho tarê artesanal da casa e couve crispy dourada.
+              </p>
+              <div class="product-footer">
+                <div class="product-price-box">
+                  <span class="price-currency">R$</span>
+                  <span class="price-amount">34,90</span>
+                </div>
+                <button class="btn-add-cart" data-id="6" data-name="Hot Roll Yumi Sweet Chilli (8 Peças)" data-price="34.90" data-image="https://images.unsplash.com/photo-1617196034183-421b4917c92d?auto=format&fit=crop&w=800&q=80" aria-label="Adicionar Hot Roll ao carrinho">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                  </svg>
+                  <span>Adicionar</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HIGHLIGHTS / DIFFERENTIALS SECTION -->
+    <section class="section differentials-section" id="diferenciais">
+      <div class="container">
+        <div class="differentials-grid">
+          <div class="diff-card">
+            <div class="diff-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+              </svg>
+            </div>
+            <h3 class="diff-title">Peixes Nobres e Frescos</h3>
+            <p class="diff-desc">Recebimento diário de salmão, atum e peixes sazonais diretamente de fornecedores certificados de alta qualidade.</p>
+          </div>
+
+          <div class="diff-card">
+            <div class="diff-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+              </svg>
+            </div>
+            <h3 class="diff-title">Embalagens Térmicas Seguras</h3>
+            <p class="diff-desc">Design exclusivo que preserva a temperatura fria dos sashimis e a crocância impecável dos pratos quentes e temakis.</p>
+          </div>
+
+          <div class="diff-card">
+            <div class="diff-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </div>
+            <h3 class="diff-title">Preparo & Entrega Ágil</h3>
+            <p class="diff-desc">Equipe especializada em alta produção artesanal para garantir que seu pedido chegue rápido e com apresentação intacta.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESTAURANT CALLOUT BANNER -->
+    <section class="banner-cta">
+      <div class="container banner-cta-container">
+        <div class="banner-cta-content">
+          <span class="banner-hanko">旨味</span>
+          <h2>Pronto para uma experiência gastronômica memorável?</h2>
+          <p>Faça seu pedido online agora mesmo e desfrute do melhor da culinária japonesa na sua casa.</p>
+          <a href="#populares" class="btn btn-primary btn-lg">Começar Meu Pedido</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contato">
+    <div class="container footer-top">
+      <div class="footer-grid">
+        
+        <!-- Brand Info -->
+        <div class="footer-col brand-col">
+          <div class="logo footer-logo">
+            <div class="logo-symbol">
+              <span class="kanji-symbol">弓</span>
+            </div>
+            <div class="logo-text">
+              <span class="brand-name">YUMI <span>SUSHI</span></span>
+              <span class="brand-sub">由美寿司 • DELIVERY ARTESANAL</span>
+            </div>
+          </div>
+          <p class="footer-about">
+            A união da tradição culinária milenar japonesa com técnicas contemporâneas. Ingredientes rigorosamente selecionados e respeito à nobreza de cada corte.
+          </p>
+          <div class="footer-socials">
+            <a href="javascript:void(0)" class="social-link" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="javascript:void(0)" class="social-link" aria-label="WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+            </a>
+            <a href="javascript:void(0)" class="social-link" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Navegação</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Página Inicial</a></li>
+            <li><a href="#categorias">Categorias do Menu</a></li>
+            <li><a href="#populares">Pratos Populares</a></li>
+            <li><a href="#diferenciais">Qualidade e Ingredientes</a></li>
+            <li><a href="#contato">Fale Conosco</a></li>
+          </ul>
+        </div>
+
+        <!-- Working Hours -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Horário de Atendimento</h4>
+          <ul class="footer-hours">
+            <li>
+              <span class="day">Terça a Quinta:</span>
+              <span class="time">18:30 - 23:00</span>
+            </li>
+            <li>
+              <span class="day">Sexta e Sábado:</span>
+              <span class="time">18:30 - 23:45</span>
+            </li>
+            <li>
+              <span class="day">Domingo:</span>
+              <span class="time">18:30 - 23:00</span>
+            </li>
+            <li>
+              <span class="day">Segunda-feira:</span>
+              <span class="time closed">Fechado para descanso</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Contact & Location -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Contato & Entrega</h4>
+          <ul class="footer-contact">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span>Av. Beira-Mar Norte, 1840 - Centro, Florianópolis - SC</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span>(48) 98765-4321 • (48) 3456-7890</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <span>pedidos@yumisushi.com.br</span>
+            </li>
+          </ul>
+          <div class="delivery-badge">
+            <span class="delivery-dot"></span>
+            <span>Raio de entrega até 12 km</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Copyright Bar -->
+    <div class="footer-bottom">
+      <div class="container footer-bottom-content">
+        <p>© 2026 Yumi Sushi. Todos os direitos reservados. Culinária Japonesa de Alta Qualidade.</p>
+        <div class="footer-bottom-links">
+          <a href="javascript:void(0)">Termos de Uso</a>
+          <span>•</span>
+          <a href="javascript:void(0)">Privacidade</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER (PAINEL LATERAL DO CARRINHO) -->
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Carrinho de Compras" aria-hidden="true">
+    <div class="cart-drawer-header">
+      <div class="cart-drawer-title">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <path d="M16 10a4 4 0 0 1-8 0"/>
+        </svg>
+        <h3>Seu Pedido</h3>
+        <span class="cart-drawer-count" id="cart-drawer-count">0</span>
+      </div>
+      <button class="cart-close-btn" id="cart-close-btn" aria-label="Fechar carrinho">✕</button>
+    </div>
+
+    <!-- Empty State -->
+    <div class="cart-empty" id="cart-empty">
+      <div class="cart-empty-icon">🍣</div>
+      <h4>Seu carrinho está vazio</h4>
+      <p>Nenhum prato adicionado ainda. Explore nossas criações no cardápio e monte seu pedido!</p>
+      <button class="btn btn-primary" id="cart-empty-cta">Ver Cardápio</button>
+    </div>
+
+    <!-- Items List & Footer (mostrado quando há itens) -->
+    <div class="cart-content-wrapper" id="cart-content-wrapper">
+      <div class="cart-items-list" id="cart-items-list" role="list">
+        <!-- Renderizado dinamicamente pelo script.js -->
+      </div>
+
+      <!-- Drawer Footer with Summary -->
+      <div class="cart-drawer-footer">
+        <div class="cart-summary">
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span id="cart-subtotal">R$ 0,00</span>
+          </div>
+          <div class="summary-row total-row">
+            <span>Total</span>
+            <span id="cart-total" class="cart-total-highlight">R$ 0,00</span>
+          </div>
+        </div>
+
+        <div class="cart-footer-actions">
+          <button class="btn btn-primary btn-block" id="cart-checkout-btn">
+            <span>Finalizar Pedido</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+          <button class="btn btn-outline btn-block" id="cart-continue-btn">
+            Continuar Comprando
+          </button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Cart Backdrop Overlay -->
+  <div class="cart-backdrop" id="cart-backdrop"></div>
+
+  <!-- CHECKOUT MODAL (FINALIZAÇÃO DE PEDIDO) -->
+  <div class="checkout-modal" id="checkout-modal" aria-hidden="true" role="dialog" aria-labelledby="checkout-modal-title">
+    <div class="checkout-modal-overlay" id="checkout-modal-overlay"></div>
+    <div class="checkout-modal-container">
+      
+      <!-- Checkout Header -->
+      <div class="checkout-header">
+        <div class="checkout-brand">
+          <div class="logo-symbol small">
+            <span class="kanji-symbol">弓</span>
+          </div>
+          <div>
+            <h2 class="checkout-title" id="checkout-modal-title">Finalização do Pedido</h2>
+            <p class="checkout-subtitle">Preencha seus dados de entrega e forma de pagamento</p>
+          </div>
+        </div>
+        <div class="checkout-header-actions">
+          <button class="checkout-back-link-btn" id="checkout-back-to-cart-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+            <span>Voltar ao Carrinho</span>
+          </button>
+          <button class="checkout-close-btn" id="checkout-close-btn" aria-label="Fechar checkout">✕</button>
+        </div>
+      </div>
+
+      <!-- Checkout Body Grid -->
+      <div class="checkout-body">
+        
+        <!-- Left Column: Form -->
+        <form class="checkout-form" id="checkout-form" novalidate>
+          
+          <!-- Seção 1: Dados do Cliente -->
+          <div class="checkout-card-section">
+            <div class="checkout-section-header">
+              <span class="section-num">1</span>
+              <h3>Dados Pessoais</h3>
+            </div>
+            <div class="form-grid">
+              <div class="form-group col-12">
+                <label for="client-name">Nome Completo <span class="required">*</span></label>
+                <input type="text" id="client-name" name="clientName" placeholder="Ex: Rodrigo Yamamoto" required>
+                <span class="error-msg" id="error-client-name">Por favor, informe seu nome completo.</span>
+              </div>
+              <div class="form-group col-12">
+                <label for="client-phone">Telefone / WhatsApp <span class="required">*</span></label>
+                <input type="tel" id="client-phone" name="clientPhone" placeholder="(48) 99876-5432" required>
+                <span class="error-msg" id="error-client-phone">Informe um número de telefone para contato.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Seção 2: Endereço de Entrega -->
+          <div class="checkout-card-section">
+            <div class="checkout-section-header">
+              <span class="section-num">2</span>
+              <h3>Endereço de Entrega</h3>
+            </div>
+            <div class="form-grid">
+              <div class="form-group col-6">
+                <label for="address-cep">CEP <span class="required">*</span></label>
+                <input type="text" id="address-cep" name="addressCep" placeholder="88015-000" maxlength="9" required>
+                <span class="error-msg" id="error-address-cep">Informe o CEP de entrega.</span>
+              </div>
+              <div class="form-group col-6">
+                <label for="address-neighborhood">Bairro <span class="required">*</span></label>
+                <input type="text" id="address-neighborhood" name="addressNeighborhood" placeholder="Ex: Centro" required>
+                <span class="error-msg" id="error-address-neighborhood">Informe o bairro.</span>
+              </div>
+              <div class="form-group col-8">
+                <label for="address-street">Rua / Avenida <span class="required">*</span></label>
+                <input type="text" id="address-street" name="addressStreet" placeholder="Ex: Av. Beira-Mar Norte" required>
+                <span class="error-msg" id="error-address-street">Informe o logradouro.</span>
+              </div>
+              <div class="form-group col-4">
+                <label for="address-number">Número <span class="required">*</span></label>
+                <input type="text" id="address-number" name="addressNumber" placeholder="Ex: 1840" required>
+                <span class="error-msg" id="error-address-number">Informe o número.</span>
+              </div>
+              <div class="form-group col-6">
+                <label for="address-complement">Complemento <span class="optional">(Opcional)</span></label>
+                <input type="text" id="address-complement" name="addressComplement" placeholder="Ex: Apto 402, Bloco A">
+              </div>
+              <div class="form-group col-6">
+                <label for="address-reference">Ponto de Referência <span class="optional">(Opcional)</span></label>
+                <input type="text" id="address-reference" name="addressReference" placeholder="Ex: Próximo à praça">
+              </div>
+            </div>
+          </div>
+
+          <!-- Seção 3: Forma de Pagamento -->
+          <div class="checkout-card-section">
+            <div class="checkout-section-header">
+              <span class="section-num">3</span>
+              <h3>Forma de Pagamento</h3>
+            </div>
+            
+            <div class="payment-options-grid">
+              <label class="payment-tile">
+                <input type="radio" name="paymentMethod" value="pix" checked>
+                <div class="payment-tile-box">
+                  <div class="payment-tile-icon">⚡</div>
+                  <div class="payment-tile-info">
+                    <span class="payment-name">Pix</span>
+                    <span class="payment-sub">Aprovação rápida</span>
+                  </div>
+                </div>
+              </label>
+
+              <label class="payment-tile">
+                <input type="radio" name="paymentMethod" value="credit">
+                <div class="payment-tile-box">
+                  <div class="payment-tile-icon">💳</div>
+                  <div class="payment-tile-info">
+                    <span class="payment-name">Cartão de Crédito</span>
+                    <span class="payment-sub">Maquininha na entrega</span>
+                  </div>
+                </div>
+              </label>
+
+              <label class="payment-tile">
+                <input type="radio" name="paymentMethod" value="debit">
+                <div class="payment-tile-box">
+                  <div class="payment-tile-icon">💳</div>
+                  <div class="payment-tile-info">
+                    <span class="payment-name">Cartão de Débito</span>
+                    <span class="payment-sub">Maquininha na entrega</span>
+                  </div>
+                </div>
+              </label>
+
+              <label class="payment-tile">
+                <input type="radio" name="paymentMethod" value="cash">
+                <div class="payment-tile-box">
+                  <div class="payment-tile-icon">💵</div>
+                  <div class="payment-tile-info">
+                    <span class="payment-name">Dinheiro</span>
+                    <span class="payment-sub">Pagamento na entrega</span>
+                  </div>
+                </div>
+              </label>
+            </div>
+
+            <!-- Detalhe do Pix com aviso de simulação -->
+            <div class="payment-context-box" id="pix-context-box">
+              <div class="pix-notice">
+                <span class="pix-badge">Simulação Acadêmica</span>
+                <p>O pagamento por <strong>Pix</strong> é simulado para fins de teste deste projeto. Nenhum valor monetário real será transferido ou cobrado.</p>
+              </div>
+            </div>
+
+            <!-- Detalhe do Dinheiro com opção de troco -->
+            <div class="payment-context-box hidden" id="cash-context-box">
+              <div class="cash-options">
+                <span class="cash-prompt">Você precisará de troco?</span>
+                <div class="cash-radio-group">
+                  <label class="custom-radio">
+                    <input type="radio" name="changeRequired" value="no" checked>
+                    <span>Não preciso de troco</span>
+                  </label>
+                  <label class="custom-radio">
+                    <input type="radio" name="changeRequired" value="yes">
+                    <span>Preciso de troco</span>
+                  </label>
+                </div>
+
+                <div class="form-group hidden" id="change-input-group">
+                  <label for="change-value">Troco para quanto?</label>
+                  <input type="text" id="change-value" placeholder="Ex: R$ 100,00">
+                  <span class="error-msg" id="error-change-value">Informe para quanto você necessita de troco.</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Detalhe para Cartões -->
+            <div class="payment-context-box hidden" id="card-context-box">
+              <p class="card-hint">
+                O entregador levará a maquininha sem fio devidamente higienizada para processar seu pagamento no local de entrega.
+              </p>
+            </div>
+
+          </div>
+        </form>
+
+        <!-- Right Column: Order Summary & Confirmation -->
+        <aside class="checkout-summary-col">
+          <div class="checkout-summary-panel">
+            <h3 class="checkout-summary-title">Resumo do Pedido</h3>
+            
+            <!-- Items scrollable list -->
+            <div class="checkout-items-list" id="checkout-items-list">
+              <!-- Renderizado dinamicamente -->
+            </div>
+
+            <!-- Financial Calculations -->
+            <div class="checkout-totals-box">
+              <div class="checkout-total-row">
+                <span>Subtotal</span>
+                <span id="checkout-subtotal">R$ 0,00</span>
+              </div>
+              <div class="checkout-total-row">
+                <span>Taxa de Entrega (Fictícia)</span>
+                <span id="checkout-delivery-fee">R$ 8,00</span>
+              </div>
+              <div class="checkout-total-row final-total">
+                <span>Total a Pagar</span>
+                <span id="checkout-total" class="highlight-total">R$ 0,00</span>
+              </div>
+            </div>
+
+            <!-- Validation Error Alert Banner -->
+            <div class="checkout-alert-error hidden" id="checkout-alert" role="alert">
+              <span>Por favor, preencha todos os campos obrigatórios marcados em vermelho.</span>
+            </div>
+
+            <button type="button" class="btn btn-primary btn-block btn-lg" id="checkout-confirm-btn">
+              <span>Confirmar Pedido</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </button>
+
+            <button type="button" class="btn btn-outline btn-block" id="checkout-cancel-btn">
+              Voltar ao Cardápio
+            </button>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- SUCCESS MODAL (TELA DE SUCESSO DO PEDIDO) -->
+  <div class="success-modal" id="order-success-modal" aria-hidden="true" role="dialog" aria-labelledby="success-order-title">
+    <div class="success-modal-overlay"></div>
+    <div class="success-modal-container">
+      
+      <div class="success-modal-header">
+        <div class="success-icon-aura">
+          <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+        <span class="success-pill">Pedido Confirmado</span>
+        <h2 class="success-title" id="success-order-title">Arigatō! Seu pedido foi recebido.</h2>
+        <p class="success-subtitle">
+          Obrigado por pedir no <strong>Yumi Sushi</strong>. Nosso Sushiman já iniciou o preparo artesanal dos seus pratos com o mais nobre frescor.
+        </p>
+      </div>
+
+      <div class="success-modal-content">
+        <!-- Order Identification Banner -->
+        <div class="success-status-bar">
+          <div class="success-code-box">
+            <span class="code-label">Número do Pedido</span>
+            <span class="code-value" id="success-order-code">#YM-7824</span>
+          </div>
+          <div class="success-status-pill">
+            <span class="status-pulse-dot"></span>
+            <span>Pedido Recebido</span>
+          </div>
+        </div>
+
+        <!-- Info Grid -->
+        <div class="success-meta-grid">
+          <div class="meta-item">
+            <span class="meta-label">Previsão de Entrega</span>
+            <span class="meta-value highlight" id="success-delivery-time">40 a 60 minutos</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Forma de Pagamento</span>
+            <span class="meta-value" id="success-payment">Pix (Simulado)</span>
+          </div>
+          <div class="meta-item col-full">
+            <span class="meta-label">Endereço de Entrega</span>
+            <span class="meta-value" id="success-address">Av. Beira-Mar Norte, 1840, Apto 402 - Centro, Florianópolis - SC</span>
+          </div>
+          <div class="meta-item col-full">
+            <span class="meta-label">Cliente & Contato</span>
+            <span class="meta-value" id="success-client">Lucas Yamamoto • (48) 99876-5432</span>
+          </div>
+        </div>
+
+        <!-- Order Items Breakdown -->
+        <div class="success-items-breakdown">
+          <h4 class="breakdown-title">Resumo dos Itens</h4>
+          <div class="success-summary-items" id="success-summary-items">
+            <!-- Inserido dinamicamente via JS -->
+          </div>
+          <div class="success-final-row">
+            <span>Total com entrega inclusa:</span>
+            <strong id="success-final-price">R$ 0,00</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="success-modal-footer">
+        <button class="btn btn-primary btn-block btn-lg" id="success-new-order-btn">
+          Fazer Novo Pedido / Voltar ao Cardápio
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast" id="toast" role="alert" aria-live="assertive">
+    <div class="toast-icon">✓</div>
+    <div class="toast-content">
+      <p class="toast-title">Item adicionado!</p>
+      <p class="toast-message" id="toast-message">Produto adicionado ao seu pedido.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
